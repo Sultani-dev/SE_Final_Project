@@ -1,0 +1,2 @@
+Repository: https://github.com/Sultani-dev/SE_Final_Project
+Vibe platform project: Not used, I just used GitHub because of time shortage

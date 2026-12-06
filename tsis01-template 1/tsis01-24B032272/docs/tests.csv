@@ -1,0 +1,11 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,FR-01,functional,Open the site and scroll,Sections About Skills Projects Contact are visible,All four sections found (automated check in headless Chromium on the local file),Pass,2026-12-06,evidence/desktop_en.png,
+T-02,FR-02,functional,Click each nav link,Page scrolls to the matching section,All four links bring their section into view (Contact is last so the page stops at the bottom with Contact fully visible),Pass,2026-12-06,evidence/desktop_en.png,
+T-03,FR-03,functional,Click KK then RU then EN,All texts change without reload and html lang changes,html lang and nav and contact heading changed to kk then ru then en,Pass,2026-12-06,evidence/desktop_ru.png,
+T-04,FR-04,functional,Choose RU and reload the page,RU is still selected,html lang is ru after reload,Pass,2026-12-06,evidence/desktop_ru.png,
+T-05,FR-05,functional,Check the email link,Link opens a mailto address,href is mailto:artwedbosta@gmail.com,Pass,2026-12-06,,
+T-06,NFR-01,responsive,Open at 360 px width,No horizontal scroll and text is readable,scrollWidth is not larger than the window width,Pass,2026-12-06,evidence/mobile_360.png,
+T-07,NFR-02,accessibility,Press Tab once,Focus outline is visible,Focused element has a solid outline,Pass,2026-12-06,,
+T-08,NFR-03,visual,Open in dark mode,Active language button is readable,Dark text on light blue background after fix R-01,Pass,2026-12-06,evidence/desktop_dark.png,Changed active button text colour (R-01)
+T-09,NFR-04,security,Open the public URL,Address starts with https and padlock is shown,,,,,
+T-10,C-01,security,Search the repository for password token key,No secrets found,,,,,

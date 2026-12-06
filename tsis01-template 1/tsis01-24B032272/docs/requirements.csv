@@ -1,0 +1,13 @@
+id,type,parent,text,priority,iteration
+G-01,goal,,Visitors learn who I am and see my work,high,1
+FR-01,functional,G-01,Site has sections About Skills Projects Contact,high,1
+FR-02,functional,G-01,Navigation links scroll to each section,high,1
+FR-03,functional,G-01,User can switch language between kk ru and en without reload,high,1
+FR-04,functional,FR-03,Chosen language is remembered in the browser,medium,2
+FR-05,functional,G-01,Contact email is visible as a mailto link,high,1
+NFR-01,non-functional,G-01,Layout works from 360 px to desktop width,high,1
+NFR-02,non-functional,G-01,Keyboard users see a visible focus outline,medium,2
+NFR-03,non-functional,G-01,Site supports light and dark theme,low,2
+NFR-04,non-functional,G-01,Site is served over HTTPS,high,2
+NFR-05,non-functional,G-01,No external scripts fonts or images,medium,1
+C-01,constraint,,Repository is public and contains no secrets,high,1

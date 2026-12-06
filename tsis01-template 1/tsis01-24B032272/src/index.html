@@ -1,0 +1,678 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="icon" href="data:,">
+<title>Sultani Murtaza — About</title>
+<meta id="meta-description" name="description" content="Personal website of Sultani Murtaza.">
+
+<style>
+:root{
+  --bg:#f3f7f9;
+  --ink:#12303b;
+  --mute:#4d6772;
+  --sky:#0b7f9e;
+  --gold:#e5a82b;
+  --card:#fff;
+  --line:#cfdde3;
+}
+
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0e1d24;
+    --ink:#e8f1f4;
+    --mute:#9db5bf;
+    --sky:#4cc3e0;
+    --gold:#f0b940;
+    --card:#15303b;
+    --line:#27434f;
+  }
+}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+
+a{color:var(--sky)}
+
+:focus-visible{
+  outline:3px solid var(--gold);
+  outline-offset:2px;
+}
+
+header{
+  position:sticky;
+  top:0;
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+  z-index:5;
+}
+
+.bar{
+  max-width:960px;
+  margin:auto;
+  padding:.6rem 1.2rem;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.8rem;
+  align-items:center;
+  justify-content:space-between;
+}
+
+nav{
+  display:flex;
+  gap:1.1rem;
+  flex-wrap:wrap;
+}
+
+nav a{
+  text-decoration:none;
+  color:var(--ink);
+  font-weight:600;
+}
+
+nav a:hover{color:var(--sky)}
+
+.lang button{
+  font:inherit;
+  padding:.25rem .7rem;
+  border:1px solid var(--line);
+  background:var(--card);
+  color:var(--ink);
+  cursor:pointer;
+  margin-left:.25rem;
+  border-radius:6px;
+}
+
+.lang button[aria-pressed="true"]{
+  background:var(--sky);
+  color:var(--bg);
+  border-color:var(--sky);
+}
+
+main{
+  max-width:960px;
+  margin:auto;
+  padding:0 1.2rem;
+}
+
+.hero{
+  padding:4.5rem 0 3rem;
+  border-bottom:4px solid var(--gold);
+}
+
+h1{
+  font:700 clamp(2.4rem,7vw,4.6rem)/1.05 Georgia,"Iowan Old Style",serif;
+  margin:0 0 1rem;
+  letter-spacing:-.02em;
+}
+
+.hero p{
+  font-size:1.25rem;
+  max-width:36rem;
+  color:var(--mute);
+  margin:0;
+}
+
+section{
+  padding:3rem 0;
+  border-bottom:1px solid var(--line);
+}
+
+h2{
+  font:700 1.8rem Georgia,serif;
+  margin:0 0 1rem;
+}
+
+section p{max-width:42rem}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1rem;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:1.1rem;
+}
+
+.card h3{
+  margin:.2rem 0 .4rem;
+  font-size:1.1rem;
+}
+
+.card p{
+  margin:0;
+  color:var(--mute);
+}
+
+ul.skills{
+  list-style:none;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem;
+}
+
+ul.skills li{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:99px;
+  padding:.25rem .9rem;
+}
+
+footer{
+  max-width:960px;
+  margin:auto;
+  padding:2rem 1.2rem;
+  color:var(--mute);
+  font-size:.9rem;
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="bar">
+
+    <nav aria-label="Main navigation"
+         data-i18n-aria-label="nav_label">
+
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#skills" data-i18n="nav_skills">Skills</a>
+      <a href="#projects" data-i18n="nav_projects">Projects</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+
+    </nav>
+
+    <div class="lang"
+         role="group"
+         aria-label="Language"
+         data-i18n-aria-label="language_label">
+
+      <button type="button" data-lang="kk" aria-pressed="false">KK</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+
+    </div>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+
+  <div class="hero">
+
+    <h1 data-i18n="name">Sultani Murtaza</h1>
+
+    <p data-i18n="tagline">
+      IT Student | Aspiring AI Developer
+    </p>
+
+  </div>
+
+
+  <!-- ABOUT -->
+
+  <section id="about">
+
+    <h2 data-i18n="nav_about">About</h2>
+
+    <p data-i18n="about_text">
+      I studied at Ghadir Private High School, where I achieved first place
+      in the school's research and science project competition. I also
+      received several certificates of recognition from the school,
+      social service programs, community associations, and other
+      organizations. Several of my articles on scientific topics were
+      published in the school's yearbook. After graduating, I worked
+      as a teacher at the same school. My interests include sports,
+      reading, science, coding and computers, history, geography,
+      astronomy, and traveling. My long-term goal is to work for a
+      European company and eventually establish my own company.
+    </p>
+
+  </section>
+
+
+  <!-- SKILLS -->
+
+  <section id="skills">
+
+  <h2 data-i18n="nav_skills">Skills</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3 data-i18n="skill_programming">Programming Languages</h3>
+      <ul class="skills">
+        <li>Java</li>
+        <li>Python</li>
+        <li>C++</li>
+        <li>JavaScript</li>
+        <li>SQL</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="skill_web">Web Development</h3>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>React</li>
+        <li data-i18n="skill_fullstack">Full-Stack Development</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="skill_mobile">Mobile Development</h3>
+      <ul class="skills">
+        <li>Android Studio</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="skill_cs">Computer Science</h3>
+      <ul class="skills">
+        <li data-i18n="skill_ads">Algorithms & Data Structures</li>
+        <li data-i18n="skill_database">Database Management</li>
+        <li>Git</li>
+        <li data-i18n="skill_problem">Problem Solving</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="skill_other">Other Skills</h3>
+      <ul class="skills">
+        <li data-i18n="skill_team">Teamwork</li>
+        <li data-i18n="skill_research">Research</li>
+        <li data-i18n="skill_teaching">Teaching</li>
+      </ul>
+    </div>
+
+  </div>
+
+</section>
+
+
+  <!-- PROJECTS -->
+
+  <section id="projects">
+
+    <h2 data-i18n="nav_projects">Projects</h2>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3 data-i18n="p1_t">
+          School Research Project
+        </h3>
+
+        <p data-i18n="p1_d">
+          A research and science project that won first place
+          at Ghadir Private High School.
+        </p>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3 data-i18n="p2_t">
+          This Website
+        </h3>
+
+        <p data-i18n="p2_d">
+          A three-language personal website built with AI
+          assistance and checked by hand.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+
+    <h2 data-i18n="nav_contact">Contact</h2>
+
+    <p>
+      <span data-i18n="contact_text">
+        Write to me by email:
+      </span>
+
+      <a href="mailto:artwedbosta@gmail.com">
+        artwedbosta@gmail.com
+      </a>
+    </p>
+
+  </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer data-i18n="footer">
+  Personal website for the Software Engineering course (TSIS #01).
+</footer>
+
+
+<script>
+
+// ========================================
+// TRANSLATIONS: ENGLISH, RUSSIAN, KAZAKH
+// ========================================
+
+var T = {
+
+  // --------------------------------------
+  // ENGLISH
+  // --------------------------------------
+
+  en: {
+
+    nav_label: "Main navigation",
+    language_label: "Language selector",
+
+    nav_about: "About",
+    nav_skills: "Skills",
+    nav_projects: "Projects",
+    nav_contact: "Contact",
+
+    name: "Sultani Murtaza",
+
+    tagline: "IT Student | Aspiring AI Developer",
+
+    about_text:
+      "I studied at Ghadir Private High School, where I achieved first place in the school's research and science project competition. I also received several certificates of recognition from the school, social service programs, community associations, and other organizations. Several of my articles on scientific topics were published in the school's yearbook. After graduating, I worked as a teacher at the same school. My interests include sports, reading, science, coding and computers, history, geography, astronomy, and traveling. My long-term goal is to work for a European company and eventually establish my own company.",
+
+    skill_programming: "Programming Languages",
+    skill_web: "Web Development",
+    skill_fullstack: "Full-Stack Development",
+    skill_mobile: "Mobile Development",
+    skill_cs: "Computer Science",
+    skill_ads: "Algorithms & Data Structures",
+    skill_database: "Database Management",
+    skill_problem: "Problem Solving",
+    skill_other: "Other Skills",
+    skill_research: "Research",
+    skill_teaching: "Teaching",
+    skill_team: "Teamwork",
+
+    p1_t: "School Research Project",
+
+    p1_d:
+      "A research and science project that won first place at Ghadir Private High School.",
+
+    p2_t: "This Website",
+
+    p2_d:
+      "A three-language personal website built with AI assistance and checked by hand.",
+
+    contact_text: "Write to me by email:",
+
+    footer:
+      "Personal website for the Software Engineering course (TSIS #01).",
+
+    description:
+      "Personal website of Sultani Murtaza. Education, achievements, skills and projects."
+
+  },
+
+
+  // --------------------------------------
+  // RUSSIAN
+  // --------------------------------------
+
+  ru: {
+
+    nav_label: "Главная навигация",
+    language_label: "Выбор языка",
+
+    nav_about: "Обо мне",
+    nav_skills: "Навыки",
+    nav_projects: "Проекты",
+    nav_contact: "Контакты",
+
+    name: "Sultani Murtaza",
+
+    tagline: "Студент IT-направления | Будущий разработчик ИИ",
+
+    about_text:
+      "Я учился в частной средней школе «Гадир», где занял первое место в школьном конкурсе исследовательских и научных проектов. Также я получил несколько сертификатов и грамот от школы, программ социального обслуживания, общественных объединений и других организаций. Несколько моих статей на научные темы были опубликованы в школьном ежегоднике. После окончания школы я работал преподавателем в той же школе. Среди моих интересов — спорт, чтение, наука, программирование и компьютеры, история, география, астрономия и путешествия. Моя долгосрочная цель — работать в европейской компании, а в будущем основать собственную компанию.",
+
+    skill_programming: "Языки программирования",
+    skill_web: "Веб-разработка",
+    skill_fullstack: "Full-Stack разработка",
+    skill_mobile: "Мобильная разработка",
+    skill_cs: "Информатика",
+    skill_ads: "Алгоритмы и структуры данных",
+    skill_database: "Управление базами данных",
+    skill_problem: "Решение проблем",
+    skill_other: "Другие навыки",
+    skill_research: "Исследования",
+    skill_teaching: "Преподавание",
+    skill_team: "Работа в команде",
+
+    p1_t: "Школьный исследовательский проект",
+
+    p1_d:
+      "Исследовательский и научный проект, занявший первое место в частной средней школе «Гадир».",
+
+    p2_t: "Этот сайт",
+
+    p2_d:
+      "Личный сайт на трёх языках, созданный с помощью ИИ и проверенный вручную.",
+
+    contact_text: "Напишите мне по электронной почте:",
+
+    footer:
+      "Личный сайт для курса «Программная инженерия» (TSIS #01).",
+
+    description:
+      "Личный сайт Султани Муртазы. Образование, достижения, навыки и проекты."
+
+  },
+
+
+  // --------------------------------------
+  // KAZAKH
+  // --------------------------------------
+
+  kk: {
+
+    nav_label: "Негізгі навигация",
+    language_label: "Тілді таңдау",
+
+    nav_about: "Мен туралы",
+    nav_skills: "Дағдылар",
+    nav_projects: "Жобалар",
+    nav_contact: "Байланыс",
+
+    name: "Sultani Murtaza",
+
+    tagline: "IT студенті | Болашақ AI әзірлеушісі",
+
+    about_text:
+      "Мен «Ғадир» жеке орта мектебінде оқыдым. Мектепте өткен ғылыми-зерттеу және ғылыми жобалар байқауында бірінші орын алдым. Сонымен қатар мектептен, әлеуметтік қызмет көрсету бағдарламаларынан, қоғамдық бірлестіктерден және басқа да ұйымдардан бірнеше марапаттау сертификаттары мен алғыс хаттар алдым. Ғылыми тақырыптардағы бірнеше мақалам мектептің жылнамасында жарияланды. Мектепті бітіргеннен кейін сол мектепте мұғалім болып жұмыс істедім. Менің қызығушылықтарыма спорт, кітап оқу, ғылым, бағдарламалау және компьютерлер, тарих, география, астрономия және саяхаттау жатады. Ұзақ мерзімді мақсатым — еуропалық компанияда жұмыс істеу және болашақта өз компаниямды құру.",
+
+    skill_programming: "Бағдарламалау тілдері",
+    skill_web: "Веб-әзірлеу",
+    skill_fullstack: "Full-Stack әзірлеу",
+    skill_mobile: "Мобильді қосымша әзірлеу",
+    skill_cs: "Информатика",
+    skill_ads: "Алгоритмдер және деректер құрылымдары",
+    skill_database: "Деректер қорын басқару",
+    skill_problem: "Мәселелерді шешу",
+    skill_other: "Басқа да дағдылар",
+    skill_research: "Зерттеу",
+    skill_teaching: "Оқыту",
+    skill_team: "Командада жұмыс істеу",
+
+    p1_t: "Мектептегі ғылыми-зерттеу жобасы",
+
+    p1_d:
+      "«Ғадир» жеке орта мектебінде бірінші орын алған ғылыми-зерттеу жобасы.",
+
+    p2_t: "Бұл веб-сайт",
+
+    p2_d:
+      "ЖИ көмегімен жасалып, қолмен тексерілген үш тілдегі жеке веб-сайт.",
+
+    contact_text: "Маған электрондық пошта арқылы жазыңыз:",
+
+    footer:
+      "«Бағдарламалық инженерия» курсына арналған жеке веб-сайт (TSIS #01).",
+
+    description:
+      "Сұлтани Мұртазаның жеке веб-сайты. Білімі, жетістіктері, дағдылары және жобалары."
+
+  }
+
+};
+
+
+// ========================================
+// LANGUAGE SWITCHING FUNCTION
+// ========================================
+
+function setLang(l) {
+
+  // Check whether the selected language exists
+
+  if (!T[l]) {
+    l = "en";
+  }
+
+  // Change the HTML language attribute
+
+  document.documentElement.lang = l;
+
+
+  // Translate all elements with data-i18n
+
+  document.querySelectorAll("[data-i18n]").forEach(function(e) {
+
+    var key = e.getAttribute("data-i18n");
+    var value = T[l][key];
+
+    if (value !== undefined) {
+      e.textContent = value;
+    }
+
+  });
+
+
+  // Translate accessibility labels
+
+  document.querySelectorAll("[data-i18n-aria-label]").forEach(function(e) {
+
+    var key = e.getAttribute("data-i18n-aria-label");
+    var value = T[l][key];
+
+    if (value !== undefined) {
+      e.setAttribute("aria-label", value);
+    }
+
+  });
+
+
+  // Update selected language button
+
+  document.querySelectorAll("[data-lang]").forEach(function(b) {
+
+    b.setAttribute(
+      "aria-pressed",
+      String(b.dataset.lang === l)
+    );
+
+  });
+
+
+  // Change page title
+
+  document.title = T[l].name + " — " + T[l].nav_about;
+
+
+  // Change meta description
+
+  document.getElementById("meta-description")
+    .setAttribute("content", T[l].description);
+
+
+  // Save selected language
+
+  try {
+    localStorage.setItem("lang", l);
+  } catch(e) {
+    // Local storage may be unavailable
+  }
+
+}
+
+
+// ========================================
+// LANGUAGE BUTTON EVENTS
+// ========================================
+
+document.querySelectorAll("[data-lang]").forEach(function(b) {
+
+  b.addEventListener("click", function() {
+
+    setLang(b.dataset.lang);
+
+  });
+
+});
+
+
+// ========================================
+// LOAD SAVED LANGUAGE
+// ========================================
+
+var s = "en";
+
+try {
+
+  s = localStorage.getItem("lang") ||
+      (navigator.language || "en").slice(0, 2);
+
+} catch(e) {
+
+  s = "en";
+
+}
+
+// Apply selected language
+
+setLang(s);
+
+</script>
+
+</body>
+</html>
